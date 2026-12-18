@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto blog</title>
+    <style>
+        img {
+            height: 300px;
+            width: 400px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <img src="/img/foto1.jpg" alt="Imagem de flor">
+    <input type="text" id="foto1" placeholder="Digite algo sobre Liriope Muscari">
+    <button id="botaofoto1">Pronto</button>
+
+    <p>Sua opinião sobre Liriope Muscari: <span id="resul"></span></p>
+    <script>
+        const rec = document.getElementById('foto1');
+        const select = document.getElementById('botaofoto1');
+        const resul = document.getElementById('resul');
+
+        function mostrarfoto1() {
+            const textodig = rec.value;
+            resul.textContent = textodig;
+        }
+        select.addEventListener('click', mostrarfoto1)
+    </script>
+
+
+    <img src="/img/foto2.jpg" alt="Imagem de flor">
+    <input type="text" id="foto2" placeholder="Digite algo sobre Nelumbo Nucifera ">
+    <button id="botaofoto2">Pronto</button>
+
+    <p>Sua opinião sobre Nelumbo Nucifera: <span id="result"></span></p>
+    <script>
+        const rece = document.getElementById('foto2');
+        const acion = document.getElementById('botaofoto2');
+        const result = document.getElementById('result');
+
+        function mostrarfoto2() {
+            const textodig = rece.value;
+            result.textContent = textodig;
+        }
+        acion.addEventListener('click', mostrarfoto2)
+    </script>
+
+
+
+    <img src="/img/foto3.jpg" alt="Imagem de flor">
+    <input type="text" id="foto3" placeholder="Digite algo sobre Euonymus Nanus ">
+    <button id="botaofoto3">Pronto</button>
+
+    <p>Sua opinião sobre Euonymus Nanus : <span id="resultado"></span></p>
+    <script>
+         const re = document.getElementById('foto3');
+        const acione = document.getElementById('botaofoto3');
+        const resultado = document.getElementById('resultado');
+
+        function mostrarfoto3() {
+            const textodig = re.value;
+            resultado.textContent = textodig;
+        }
+        acione.addEventListener('click', mostrarfoto3)
+    </script>
+
+
+
+    <textarea name="area" id="area" placeholder="Faça um comentário"></textarea>
+    <button id="botaoarea">Pronto</button>
+
+    <p>Seu comentário : <span id="resulta"></span></p>
+    <script>
+         const recebe = document.getElementById('area');
+        const aciona = document.getElementById('botaoarea');
+        const resulta = document.getElementById('resulta');
+
+        function mostrararea() {
+            const textodig = recebe.value;
+            resulta.textContent = textodig;
+        }
+        aciona.addEventListener('click', mostrararea)
+    </script>
+
+</body>
+
+</html>
+

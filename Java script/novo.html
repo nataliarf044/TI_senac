@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="meuInput" placeholder="Digite um texto">
+    <button id="meuBotao">Exibir MSG</button>
+
+    <p>Você Digitou: <span id="result"></span></p>
+    <script>
+        const input = document.getElementById('meuInput');
+        const botao = document.getElementById('meuBotao');
+        const result = document.getElementById('result');
+
+        function mostrarTexto(){
+            const textodigitado = input.value;
+            result.textContent = textodigitado;
+        }
+        botao.addEventListener('click', mostrarTexto)
+
+
+    </script>
+
+    <input type="text" id="cor" placeholder="Digite uma cor">
+    <button id="botaocor">Exibir cor</button>
+
+    <p>Você Digitou a Cor: <span id="resultado"></span></p>
+    <script>
+        const palavra = document.getElementById('cor');
+        const botaocor = document.getElementById('botaocor');
+        const resultado = document.getElementById('resultado');
+
+        function mostrarCor(){
+            const texto = palavra.value;
+            resultado.textContent = texto;
+        }
+        botaocor.addEventListener('click', mostrarCor)
+
+
+    </script>
+    <input type="text" id="meupais" placeholder="Digite o nome de um país">
+    <button id="botaopais">Exibir país</button>
+
+    <p>Você Digitou: <span id="resulta"></span></p>
+    <script>
+        const recebe = document.getElementById('meupais');
+        const aciona = document.getElementById('botaopais');
+        const resulta = document.getElementById('resulta');
+
+        function mostrarPais(){
+            const textodig = recebe.value;
+            resulta.textContent = textodig;
+        }
+        aciona.addEventListener('click', mostrarPais)
+
+
+    </script>
+    
+
+
+    
+</body>
+</html>
